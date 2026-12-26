@@ -1,1 +1,2 @@
-
+This folder contains the mirrored parts that are actually used in the crankshaft assembly, by creating mirrors of the original section. Download all of them, and in the other Crankshaft Folder, download the Crankshaft.iam file, and load the mirrored parts into that assembly file.
+The original housing in the other Crankshaft folder, which can also be used but only to create a new assembly, rather than loading into the current one due to compatibility issue of the parts
